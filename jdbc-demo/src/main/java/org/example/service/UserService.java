@@ -23,9 +23,8 @@ public class UserService {
         return userDAO.getAllUsers();
     }
 
-    public void updateUser(int id, User user) {
-        user.setId(id);
-        userDAO.updateUser(user);
+    public User getUserById(int id) {
+        return userDAO.getUserById(id);
     }
 
     public void deleteUser(int id) {
